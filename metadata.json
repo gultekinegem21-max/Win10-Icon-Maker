@@ -1,0 +1,6 @@
+{
+  "name": "Windows Icon Maker",
+  "description": "Convert your image to native Windows 10 icons (.ico) right in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
